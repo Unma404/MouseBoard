@@ -82,3 +82,6 @@ Project PC Native is an unofficial, independent experimental project.
 ---
 
 **Project PC Native — Under active development.**
+## Documentation
+
+- [Frequently Asked Questions (FAQ)](FAQ.md)
