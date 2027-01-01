@@ -21,8 +21,7 @@ adaptation project for compatible runtimes.
 - Radio and binocular controls.
 - Native control prompt improvements.
 
-MouseBoard is an independent community project.
-It is not affiliated with Rockstar Games or Take-Two.
+
 
 No game installation, game assets or game executable
 are supplied as standalone game files.
