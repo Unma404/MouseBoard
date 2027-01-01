@@ -25,3 +25,11 @@ adaptation project for compatible runtimes.
 
 No game installation, game assets or game executable
 are supplied as standalone game files.
+
+## Gameplay Showcase
+
+MouseBoard Pre-Alpha E2 in action.
+
+[![Watch the gameplay showcase](https://img.youtube.com/vi/DvWhNpk50hM/hqdefault.jpg)](https://www.youtube.com/watch?v=DvWhNpk50hM)
+
+[Watch on YouTube](https://www.youtube.com/watch?v=DvWhNpk50hM)
